@@ -1,0 +1,87 @@
+<!DOCUMENT html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-width=1.0" />
+    <title>ISCCPT Taipei Trip</title>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css" rel="stylesheet" />
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- The Mapbox container -->
+    <div id="map"></div>
+
+    <!-- The Story layer -->
+    <div id="story">
+
+      <!-- Intro Section -->
+      <section id="intro" class="chapter active">
+        <div class="card">
+          <h1>Our ISCCPT Winter Taipei Trip</h1>
+          <p>A memorable journey through Taipei's rich culture and culinary delights.</p>
+          <p class="scroll-prompt">Scroll down to explore &darr;</p>
+        </div>
+      </section>
+
+      <!-- Chapter 1: NCU -->
+      <section id="ncu-campus" class="chapter">
+        <div class="card">
+          <h2>National Central University</h2>
+          <img src="ncu_campus.png" alt="National Central University" class="story-img" />
+          <p>Our journey started at the National Central University in Taoyuan. Known for its expansive green campus and
+            iconic tall pine trees, it provided a peaceful and scenic start before heading into the bustling city of
+            Taipei.</p>
+        </div>
+      </section>
+
+      <!-- Chapter 2: Nanmen Market -->
+      <section id="nanmen-market" class="chapter">
+        <div class="card">
+          <h2>Nanmen Market</h2>
+          <img src="nanmen_market.png" alt="Nanmen Market" class="story-img" />
+          <p>A true haven for food lovers! Located near the Chiang Kai-shek Memorial Hall, Nanmen Market is famous for
+            its vibrant atmosphere, fresh produce, and mouth-watering traditional snacks. Experiencing the sheer energy
+            of local vendors selling everything from dried meats to festive pastries was unforgettable.</p>
+        </div>
+      </section>
+
+      <!-- Chapter 3: Halal Beef Noodle -->
+      <section id="halal-beef-noodle" class="chapter">
+        <div class="card">
+          <h2>Halal Chinese Beef Noodle</h2>
+          <img src="halal_beef_noodle.png" alt="Halal Beef Noodle" class="story-img" />
+          <p>A trip to Taipei isn't complete without having beef noodles. I visited the Michelin-recognized Halal
+            Chinese Beef Noodle Restaurant in Da'an. The steaming bowl of rich, dark broth combined with exquisitely
+            tender beef and freshly cut scallions was an absolutely perfect culinary experience.</p>
+        </div>
+      </section>
+
+      <!-- Chapter 4: Fort San Domingo -->
+      <section id="fort-san-domingo" class="chapter">
+        <div class="card">
+          <h2>Fort San Domingo</h2>
+          <img src="fort_san_domingo.png" alt="Fort San Domingo" class="story-img" />
+          <p>Taking a scenic trip to Tamsui, I explored the historical red brick walls of Fort San Domingo. Sitting atop
+            a green hill overlooking the Tamsui River, the fort provides stunning sunset views and serves as a powerful
+            reminder of Taiwan's complex colonial history spanning several centuries.</p>
+        </div>
+      </section>
+
+      <!-- Outro Section -->
+      <section id="outro" class="chapter">
+        <div class="card">
+          <h2>The End</h2>
+          <p>Hope you enjoyed this brief tour of our Taipei trip!</p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- App Logic -->
+    <script type="module" src="main.js"></script>
+  </body>
+
+  </html>
