@@ -1,0 +1,29 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: # Allows manual trigger from GitHub Actions UI
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Needed to push to the gh-pages deployment branch
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Inject Mapbox Token
+        run: |
+          echo "Replacing placeholder with GitHub Secret Token"
+          sed -i "s/YOUR_MAPBOX_ACCESS_TOKEN/${{ secrets.MAPBOX_TOKEN }}/g" main.js
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./ # Publish the root directory directly
+          exclude_assets: '.github,node_modules'
